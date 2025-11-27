@@ -1,0 +1,34 @@
+<screen>
+	<view style_bg_color="0x000" scrollbar_mode="off">
+		<lv_obj
+			flex_flow="column"
+			style_pad_row="0"
+			align="left_mid"
+			x="6"
+			y="0"
+			width="160"
+			style_flex_track_place="center"
+		>
+			<style name="style_default_container" />
+			<lv_label name="label_time" text="" style_text_color="0xFFF" style_text_font="font_60" />
+			<lv_label
+				name="label_date"
+				text=""
+				style_text_color="0xe0e0e0"
+				style_text_font="font_20"
+				style_margin_top="-3"
+			/>
+			<lv_obj flex_flow="row" style_margin_top="1" style_pad_column="5">
+				<style name="style_default_container" />
+				<weather_card name="weather_card_0" />
+				<weather_card name="weather_card_1" />
+				<weather_card name="weather_card_2" />
+				<weather_card name="weather_card_3" />
+				<weather_card name="weather_card_4" />
+			</lv_obj>
+		</lv_obj>
+		<lv_obj name="milk_time_list" align="right_mid" x="-4" y="0" flex_flow="column" style_pad_row="1" height="154">
+			<style name="style_default_container" />
+		</lv_obj>
+	</view>
+</screen>

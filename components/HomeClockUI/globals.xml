@@ -1,0 +1,50 @@
+<globals>
+	<api>
+		<!-- Add <enumdefs> here -->
+	</api>
+
+	<consts>
+		<!-- Add <px>, <int>, <color> etc here -->
+	</consts>
+
+	<styles>
+		<!-- Add <style> tags here -->
+		<style
+			name="style_default_container"
+			width="content"
+			height="content"
+			border_opa="0"
+			bg_opa="0"
+			shadow_opa="0"
+			pad_all="0"
+			flex_cross_place="center"
+		/>
+	</styles>
+
+	<subjects>
+		<!-- Add <int>, <string>, or <float> subjects here -->
+	</subjects>
+
+	<images>
+		<!-- Add <file> or <data> tags here -->
+		<data name="ic_01" color_format="argb8888" src_path="images/01d@2x.png" />
+		<data name="ic_02" color_format="argb8888" src_path="images/02d@2x.png" />
+		<data name="ic_03" color_format="argb8888" src_path="images/03d@2x.png" />
+		<data name="ic_09" color_format="argb8888" src_path="images/09d@2x.png" />
+		<data name="ic_10" color_format="argb8888" src_path="images/10d@2x.png" />
+		<data name="ic_11" color_format="argb8888" src_path="images/11d@2x.png" />
+		<data name="ic_13" color_format="argb8888" src_path="images/13d@2x.png" />
+		<data name="ic_50" color_format="argb8888" src_path="images/50d@2x.png" />
+		<data name="ic_pediatrics" color_format="argb8888" src_path="images/pediatrics.png" />
+		<data name="yeye" color_format="rgb888" src_path="images/yeye.png" />
+	</images>
+
+	<fonts>
+		<!-- Add <bin> , <tiny_ttf>, <freetype> tags here -->
+		<tiny_ttf name="font_16" as_file="false" src_path="fonts/Roboto-Medium.ttf" size="16" />
+		<tiny_ttf name="font_20" as_file="false" src_path="fonts/Roboto-Medium.ttf" size="20" />
+		<tiny_ttf name="font_24" as_file="false" src_path="fonts/Roboto-Medium.ttf" size="24" />
+		<tiny_ttf name="font_30" as_file="false" src_path="fonts/Roboto-Medium.ttf" size="40" />
+		<tiny_ttf name="font_60" as_file="false" src_path="fonts/Roboto-Medium.ttf" size="60" />
+	</fonts>
+</globals>
