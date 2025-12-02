@@ -1,1 +1,4 @@
-esptool.py -p /dev/ttyACM0 --before default_reset --after hard_reset write_flash 0x410000 storage.bin
+# HomeClock
+Made for my son :)
+
+<img src="screen.jpg"/>
